@@ -1,4 +1,9 @@
-# Genera la animacion de la serpiente de contribuciones y la publica en la rama "output".
+# ES: Genera la animación de la serpiente de contribuciones y la publica en la rama "output".
+#     Las acciones van fijadas por SHA completo (el comentario indica la versión);
+#     Dependabot propone las subidas.
+# EN: Generates the contribution snake animation and publishes it to the "output" branch.
+#     Actions are pinned to a full commit SHA (the comment shows the version);
+#     Dependabot proposes the bumps.
 name: Generar serpiente de contribuciones
 
 on:
@@ -17,7 +22,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: Generar SVG de la serpiente
-        uses: Platane/snk/svg-only@v3
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
@@ -25,7 +30,7 @@ jobs:
             dist/github-contribution-grid-snake.svg
 
       - name: Publicar en la rama output
-        uses: crazy-max/ghaction-github-pages@v4
+        uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5.1.0
         with:
           target_branch: output
           build_dir: dist
