@@ -24,7 +24,7 @@
 
 ## Español
 
-Soy Daniel (Zero en la red), de Algeciras. Trabajo como **Técnico de Sistemas y Seguridad (SysAdmin) en Sociedad Estiba**, en el Puerto de Algeciras, desde julio de 2026.
+Soy Daniel (Zero en la red), de Algeciras. Trabajo como **técnico de sistemas y desarrollador en Sociedad de Estiba Algeciras** desde julio de 2026, entre servidores Windows y Linux, virtualización y desarrollo en C# y .NET.
 
 Me muevo entre sistemas y desarrollo. Antes estuve en Plexus Tech, en remoto, montando servidores Windows y Linux, backups con Veritas NetBackup, Active Directory y soporte N2/N3. Y antes de eso, en agencia, haciendo webs y apps con Laravel y Vue a la vez que llevaba la red de los clientes. Fuera del trabajo tengo un servidor en casa con Coolify y Docker detrás de Cloudflare, y es donde pruebo casi todo antes de usarlo en serio.
 
@@ -44,7 +44,7 @@ Estoy abierto a proyectos puntuales. Si quieres comentarme algo, [agenda una cit
 
 `HTML` `CSS` `JavaScript` `Cloudflare Pages`
 
-**[Bolsillo](https://github.com/zeroit789/bolsillo)**: app de escritorio para llevar las finanzas personales. Funciona sin conexión, sin cuentas y sin telemetría. Los datos se guardan cifrados en el equipo y se pueden exportar a Excel, PDF y CSV. Versión 1.1.0, licencia MIT.
+**[Bolsillo](https://github.com/zeroit789/bolsillo)**: app de escritorio para llevar las finanzas personales. Funciona sin conexión, sin cuentas y sin telemetría. Los datos se guardan cifrados en el equipo y se pueden exportar a Excel, PDF y CSV. Versión 1.2.0, licencia MIT.
 `Tauri 2` `Rust` `Vue 3` `TypeScript` `Pinia`
 
 **[KenshiCoop (fork)](https://github.com/zeroit789/KenshiCoop)**: multijugador cooperativo para Kenshi, sobre el proyecto de [nhoral](https://github.com/nhoral/KenshiCoop). Mi fork junta varias correcciones propias en una misma build, y con ella el cooperativo a dos jugadores funciona. Las correcciones las he mandado también como pull requests al proyecto original.
@@ -54,7 +54,7 @@ Estoy abierto a proyectos puntuales. Si quieres comentarme algo, [agenda una cit
 `C++` `CMake` `.NET`
 
 <!-- Proyecto privado: una línea, sin enlace al repo -->
-En desarrollo, en privado: un generador de facturas para autónomos y PYMEs españolas, preparado para VeriFACTU (RD 1007/2023), que será obligatorio desde el 1 de enero de 2027 para sociedades y desde el 1 de julio de 2027 para el resto.
+En desarrollo, en privado: un generador de facturas para autónomos y PYMEs españolas, preparado para VeriFACTU (RD 1007/2023), al que empresas y autónomos deben estar adaptados antes del 6 de octubre de 2028.
 
 ### Stack
 
@@ -67,6 +67,7 @@ En desarrollo, en privado: un generador de facturas para autónomos y PYMEs espa
 ![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![.NET](https://img.shields.io/badge/C%23_%2F_.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -108,7 +109,7 @@ Idiomas: español nativo, inglés B1.
 
 ## English
 
-I'm Daniel (Zero online), based in Algeciras, Spain. I work as a **Systems and Security Technician (SysAdmin) at Sociedad Estiba** in the Port of Algeciras, where I started in July 2026.
+I'm Daniel (Zero online), based in Algeciras, Spain. I work as a **systems technician and developer at Sociedad de Estiba Algeciras**, where I started in July 2026, across Windows and Linux servers, virtualisation and C#/.NET development.
 
 My work sits between infrastructure and development. Before this job I was at Plexus Tech, working remotely on Windows and Linux server rollouts, Veritas NetBackup, Active Directory and tier 2/3 support. Before that I worked at an agency, building websites and apps with Laravel and Vue while also looking after clients' networks. On the side I run a home server with Coolify and Docker behind Cloudflare, which is where I try things out before using them for real.
 
@@ -128,7 +129,7 @@ I'm open to occasional projects. If you want to talk, [book a call at danimefle.
 
 `HTML` `CSS` `JavaScript` `Cloudflare Pages`
 
-**[Bolsillo](https://github.com/zeroit789/bolsillo)**: a desktop app for personal finances. It works offline, with no accounts and no telemetry. Data is stored encrypted on your machine and can be exported to Excel, PDF and CSV. Version 1.1.0, MIT licensed.
+**[Bolsillo](https://github.com/zeroit789/bolsillo)**: a desktop app for personal finances. It works offline, with no accounts and no telemetry. Data is stored encrypted on your machine and can be exported to Excel, PDF and CSV. Version 1.2.0, MIT licensed.
 `Tauri 2` `Rust` `Vue 3` `TypeScript` `Pinia`
 
 **[KenshiCoop (fork)](https://github.com/zeroit789/KenshiCoop)**: co-op multiplayer for Kenshi, built on [nhoral's project](https://github.com/nhoral/KenshiCoop). My fork bundles several of my own fixes into a single build, and with it two-player co-op works. I've also sent those fixes upstream as pull requests.
@@ -138,7 +139,7 @@ I'm open to occasional projects. If you want to talk, [book a call at danimefle.
 `C++` `CMake` `.NET`
 
 <!-- Private project: one line, no repo link -->
-In development, privately: an invoicing tool for Spanish freelancers and small businesses, built for VeriFACTU (Royal Decree 1007/2023), Spain's e-invoicing rules that become mandatory on January 1, 2027 for companies and July 1, 2027 for everyone else.
+In development, privately: an invoicing tool for Spanish freelancers and small businesses, built for VeriFACTU (Royal Decree 1007/2023), Spain's rules for invoicing software, which companies and freelancers must comply with before October 6, 2028.
 
 ### Stack
 
@@ -151,6 +152,7 @@ In development, privately: an invoicing tool for Spanish freelancers and small b
 ![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![.NET](https://img.shields.io/badge/C%23_%2F_.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
